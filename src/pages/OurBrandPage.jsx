@@ -1,4 +1,4 @@
-import { Award, CheckCircle2, PackageSearch, ShieldCheck, Wrench } from "lucide-react";
+import { Award, CheckCircle2, PackageSearch, ShieldCheck } from "lucide-react";
 
 const BRAND_LINES = [
   {
@@ -37,14 +37,6 @@ const BRAND_LINES = [
       "Agricultural V-Belts",
     ],
   },
-];
-
-const TECH_SUPPORT = [
-  "Rolling bearing classifications",
-  "Bearing tolerances and fits",
-  "Internal clearance guidance",
-  "Bearing lubrication guidance",
-  "Vibration and noise reference",
 ];
 
 export default function OurBrandPage() {
@@ -104,26 +96,6 @@ export default function OurBrandPage() {
             </article>
           ))}
         </div>
-      </section>
-
-      <section className="container-x pb-20 md:pb-28">
-        <article className="border border-white/10 bg-[#101010] p-8 md:p-10">
-          <div className="inline-flex items-center gap-2 text-[#C0002F] mb-5">
-            <Wrench className="w-5 h-5" strokeWidth={2} />
-            <span className="label-eyebrow">KYK Technical Support Coverage</span>
-          </div>
-          <p className="text-zinc-300 text-sm leading-relaxed max-w-3xl mb-6">
-            Along with product supply, KYK technical references support correct bearing selection,
-            installation, and maintenance practices for improved uptime.
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-            {TECH_SUPPORT.map((topic) => (
-              <div key={topic} className="border border-white/10 bg-black/30 px-4 py-4 text-sm text-zinc-200">
-                {topic}
-              </div>
-            ))}
-          </div>
-        </article>
       </section>
 
       <section className="border-y border-white/10 bg-[#0d0d0d]">

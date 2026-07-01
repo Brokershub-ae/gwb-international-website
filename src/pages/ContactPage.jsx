@@ -51,7 +51,7 @@ export default function ContactPage() {
             Let&apos;s discuss your supply requirements.
           </h1>
           <p className="mt-10 max-w-2xl text-lg text-zinc-300 leading-relaxed">
-            Bearings, V-belts, oil seals, lubricants, or complete maintenance supply solutions — our
+            Bearings, V-Belts, Greases, Lubricants, or complete maintenance supply solutions — our
             team is ready to assist.
           </p>
         </div>
